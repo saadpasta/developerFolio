@@ -101,11 +101,12 @@ const educationInfo = {
       logo: require("./assets/images/HullLogo.png"),
       subHeader: "BSc Robotics and Artificial Intelligence",
       duration: "Sept 2023 – July 2026",
-      desc: "Focused on machine learning, computer vision, reinforcement learning, and autonomous robotics.",
+      desc: "Completed core modules across Artificial Intelligence, Machine Learning, Computer Vision, Algorithms & Data Structures, Data Analysis & Visualisation, and Robotic Systems.",
       descBullets: [
-        "Engineered a real-time computer vision referee using YOLOv11 Nano and OpenCV, achieving 0.970 mAP@50 and 12–15 FPS on CPU.",
-        "Developed an autonomous multi-agent pursuit simulation in ROS 2 Humble achieving a First-Class grade (1st).",
-        "Conducted end-to-end predictive modelling and fairness evaluation applying XGBoost, SHAP, and LIME."
+        "Implemented pathfinding, graph search, and reinforcement learning algorithms (A*, Dijkstra, BFS/DFS, Q-learning) alongside core data structures and computational problem-solving.",
+        "Built end-to-end predictive modelling and data visualisation pipelines using ensemble methods, XGBoost, clustering, and model interpretability tools (SHAP and LIME).",
+        "Engineered real-time computer vision systems with YOLOv11 and OpenCV, and developed multi-agent autonomous robotics simulations in ROS 2 Humble.",
+        "Worked across embedded systems, IoT devices, control engineering, and agile team software development."
       ]
     },
     {
@@ -213,7 +214,7 @@ const bigProjects = {
       image: require("./assets/images/ros2-pursuit.png"),
       projectName: "Multi-Agent Pursuit Simulation (University Project)",
       projectDesc:
-        "Autonomous 4-agent pursuit simulation built in ROS 2 Humble using decentralised inter-node communication, 0.4s predictive lead-pursuit lookahead, and virtual repulsion fields. Awarded a First-Class grade.",
+        "Autonomous 4-agent pursuit simulation built in ROS 2 Humble using decentralised inter-node communication, 0.4s predictive lead-pursuit lookahead, and virtual repulsion fields.",
       footerLink: [
         {
           name: "View on GitHub",
