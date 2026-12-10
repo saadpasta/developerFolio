@@ -2,7 +2,6 @@
 
 // To change portfolio colors globally go to the _globalColor.scss file
 
-import emoji from "react-easy-emoji";
 import splashAnimation from "./assets/lottie/splashAnimation"; // Rename to your file name for custom animation
 
 // Splash Screen
@@ -175,7 +174,7 @@ const bigProjects = {
   subtitle: "MACHINE LEARNING, REINFORCEMENT LEARNING & ROBOTICS SYSTEMS",
   projects: [
     {
-      image: require("./assets/images/saayaHealthLogo.webp"), // TODO: Replace with WikiLens screenshot
+      image: require("./assets/images/saayaHealthLogo.webp"),
       projectName: "WikiLens — Verifiable Hybrid RAG Engine",
       projectDesc:
         "Full-stack RAG pipeline built with Python, FastAPI, Qdrant, and Next.js. Combines dense embeddings with BM25 sparse search and Cohere Rerank 3.5, featuring deterministic n-gram citation verification and a confidence abstention gate.",
@@ -187,7 +186,7 @@ const bigProjects = {
       ]
     },
     {
-      image: require("./assets/images/nextuLogo.webp"), // TODO: Replace with CarRacing screenshot/GIF
+      image: require("./assets/images/nextuLogo.webp"),
       projectName: "Autonomous Driving RL Agent (PPO)",
       projectDesc:
         "Vision-based Proximal Policy Optimisation agent trained in PyTorch and Stable-Baselines3 to drive from raw pixels in Gymnasium's CarRacing-v3. Achieved an 833.48 mean reward and 0% spinout rate across 20 unseen procedural tracks.",
@@ -199,7 +198,7 @@ const bigProjects = {
       ]
     },
     {
-      image: require("./assets/images/saayaHealthLogo.webp"), // TODO: Replace with Uno detector screenshot
+      image: require("./assets/images/saayaHealthLogo.webp"),
       projectName: "Uno Cheat Detector (University Project)",
       projectDesc:
         "Real-time computer vision referee engineered with YOLOv11 Nano and OpenCV, achieving 0.970 mAP@50 at 12–15 FPS on CPU. Uses a temporal debounce filter and deterministic state machine to validate card plays and flag rule violations.",
@@ -211,7 +210,7 @@ const bigProjects = {
       ]
     },
     {
-      image: require("./assets/images/nextuLogo.webp"), // TODO: Replace with ROS 2 simulation screenshot
+      image: require("./assets/images/nextuLogo.webp"),
       projectName: "Multi-Agent Pursuit Simulation (University Project)",
       projectDesc:
         "Autonomous 4-agent pursuit simulation built in ROS 2 Humble using decentralised inter-node communication, 0.4s predictive lead-pursuit lookahead, and virtual repulsion fields. Awarded a First-Class grade.",
@@ -223,7 +222,7 @@ const bigProjects = {
       ]
     },
     {
-      image: require("./assets/images/saayaHealthLogo.webp"), // TODO: Replace with Raycaster screenshot
+      image: require("./assets/images/saayaHealthLogo.webp"),
       projectName: "2.5D Raycasting Engine",
       projectDesc:
         "Software-rendered 2.5D raycaster built from scratch in Python and NumPy. Refactored inner rendering loops into Numba JIT kernels (@njit), cutting frame render times by ~7x to hit 350+ FPS, complete with line-of-sight enemy AI and a 2D level editor.",
@@ -235,7 +234,7 @@ const bigProjects = {
       ]
     }
   ],
-  display: true // Set false to hide this section, defaults to true
+  display: true
 };
 
 // Achievement Section
