@@ -1,6 +1,6 @@
 /* Change this file to get your personal Portfolio */
 
-// To change portfolio colors globally go to the  _globalColor.scss file
+// To change portfolio colors globally go to the _globalColor.scss file
 
 import emoji from "react-easy-emoji";
 import splashAnimation from "./assets/lottie/splashAnimation"; // Rename to your file name for custom animation
@@ -21,44 +21,35 @@ const illustration = {
 
 const greeting = {
   username: "Charlie Atkinson",
-  title: "Hi all, I'm Charlie!",
-  subTitle: emoji(
-    "A Robotics and AI graduate from the University of Hull with a passion for Artificial Intelligence, Machine Learning, and Data Science 🚀. Skilled in Python, machine learning algorithms, computer vision, and NLP."
-  ),
-  resumeLink: "", // Add your resume link here if available
+  title: "Hi, I'm Charlie",
+  subTitle:
+    "BSc Robotics and AI graduate from the University of Hull. I build end-to-end machine learning systems—from computer vision and reinforcement learning models to full-stack RAG pipelines. Currently looking for Junior Machine Learning Engineer roles in the UK.",
+  resumeLink: "./Charlie%20Atkinson%20Professional%20CV.docx", // Points to public/Charlie Atkinson Professional CV.docx
   displayGreeting: true // Set false to hide this section, defaults to true
 };
 
 // Social Media Links
 
 const socialMediaLinks = {
-  github: "https://github.com/charlieatkinson",
-  linkedin: "https://www.linkedin.com/", // Add your LinkedIn URL if available
+  github: "https://github.com/CharlieAtkinson",
+  linkedin: "https://www.linkedin.com/in/charliexavatkinson",
   email: "charlie@charlesxatkinson.co.uk",
   gitlab: "",
   facebook: "",
   medium: "",
   stackoverflow: "",
-  // Instagram, Twitter and Kaggle are also supported in the links!
-  // To customize icons and social links, tweak src/components/SocialMedia
   display: true // Set true to display this section, defaults to false
 };
 
 // Skills Section
 
 const skillsSection = {
-  title: "What I do",
-  subTitle: "PASSIONATE DATA SCIENCE, MACHINE LEARNING & ROBOTICS PRACTITIONER",
+  title: "What I Do",
+  subTitle: "MACHINE LEARNING ENGINEERING, COMPUTER VISION & ROBOTICS",
   skills: [
-    emoji(
-      "⚡ Build robust Machine Learning and Deep Learning models for classification, NLP, and predictive tasks"
-    ),
-    emoji(
-      "⚡ Develop real-time computer vision systems using YOLOv11 and OpenCV"
-    ),
-    emoji(
-      "⚡ Implement autonomous multi-agent simulations and robotics solutions using ROS 2 Humble and Python"
-    )
+    "Build and deploy full-stack Retrieval-Augmented Generation (RAG) engines using FastAPI, Qdrant, and Docker",
+    "Train computer vision and reinforcement learning models using PyTorch, YOLOv11, Stable-Baselines3, and OpenCV",
+    "Develop autonomous multi-agent simulations and robotics systems in Python, C#, and ROS 2 Humble"
   ],
 
   /* Make Sure to include correct Font Awesome Classname to view your icon
@@ -70,11 +61,15 @@ https://fontawesome.com/icons?d=gallery */
       fontAwesomeClassname: "fab fa-python"
     },
     {
-      skillName: "tensorflow",
+      skillName: "pytorch / ml",
       fontAwesomeClassname: "fas fa-brain"
     },
     {
-      skillName: "database",
+      skillName: "docker",
+      fontAwesomeClassname: "fab fa-docker"
+    },
+    {
+      skillName: "sql / vector db",
       fontAwesomeClassname: "fas fa-database"
     },
     {
@@ -82,24 +77,16 @@ https://fontawesome.com/icons?d=gallery */
       fontAwesomeClassname: "fab fa-git-alt"
     },
     {
-      skillName: "aws",
-      fontAwesomeClassname: "fab fa-aws"
-    },
-    {
       skillName: "linux",
       fontAwesomeClassname: "fab fa-linux"
     },
     {
-      skillName: "js",
+      skillName: "javascript",
       fontAwesomeClassname: "fab fa-js"
     },
     {
-      skillName: "html-5",
-      fontAwesomeClassname: "fab fa-html5"
-    },
-    {
-      skillName: "css3",
-      fontAwesomeClassname: "fab fa-css3-alt"
+      skillName: "next.js / react",
+      fontAwesomeClassname: "fab fa-react"
     }
   ],
   display: true // Set false to hide this section, defaults to true
@@ -115,7 +102,7 @@ const educationInfo = {
       logo: require("./assets/images/HullLogo.png"),
       subHeader: "BSc Robotics and Artificial Intelligence",
       duration: "Sept 2023 – July 2026",
-      desc: "Engineered real-time computer vision systems, multi-agent ROS 2 simulations, and complex AI search/reinforcement learning models.",
+      desc: "Focused on machine learning, computer vision, reinforcement learning, and autonomous robotics.",
       descBullets: [
         "Engineered a real-time computer vision referee using YOLOv11 Nano and OpenCV, achieving 0.970 mAP@50 and 12–15 FPS on CPU.",
         "Developed an autonomous multi-agent pursuit simulation in ROS 2 Humble achieving a First-Class grade (1st).",
@@ -135,22 +122,22 @@ const educationInfo = {
 // Your top 3 proficient stacks/tech experience
 
 const techStack = {
-  viewSkillBars: true, //Set it to true to show Proficiency Section
+  viewSkillBars: false,
   experience: [
     {
-      Stack: "Machine Learning & Data Science", //Insert stack or technology you have experience in
-      progressPercentage: "90%" //Insert relative proficiency in percentage
+      Stack: "Machine Learning & Deep Learning",
+      progressPercentage: "90%"
     },
     {
-      Stack: "Python & Software Dev",
+      Stack: "Python & Backend (FastAPI/Docker)",
       progressPercentage: "85%"
     },
     {
-      Stack: "Robotics & Computer Vision",
+      Stack: "Computer Vision & Robotics",
       progressPercentage: "80%"
     }
   ],
-  displayCodersrank: false // Set true to display codersrank badges section need to changes your username in src/containers/skillProgress/skillProgress.js:17:62, defaults to false
+  displayCodersrank: false
 };
 
 // Work experience section
@@ -163,11 +150,11 @@ const workExperiences = {
       company: "Virgin Media O2 (UK)",
       companylogo: require("./assets/images/VirginLogo.png"),
       date: "Summer 2024",
-      desc: "Completed a data science interview project involving cleaning, analysing, and processing a large dataset.",
+      desc: "Completed a data science project involving cleaning, analysing, and processing a large dataset.",
       descBullets: [
-        "Evaluated different machine learning models and decided on a Random Forest Classifier.",
-        "Trained and tuned the model, evaluated performance using confusion matrices and F1 score to improve accuracy.",
-        "Enhanced skills in Jupyter Notebook, Scikit-learn, Matplotlib, and Microsoft Excel."
+        "Evaluated multiple classification algorithms and selected a Random Forest Classifier based on validation performance.",
+        "Tuned hyperparameters and evaluated results using confusion matrices and F1 scores to improve accuracy.",
+        "Built data processing and visualisation workflows in Python (Scikit-learn, Matplotlib) and Excel."
       ]
     }
   ]
@@ -185,44 +172,78 @@ const openSource = {
 
 const bigProjects = {
   title: "Projects",
-  subtitle:
-    "SOME KEY MACHINE LEARNING, DEEP LEARNING, AND CLOUD PROJECTS THAT I HAVE BUILT",
+  subtitle: "MACHINE LEARNING, REINFORCEMENT LEARNING & ROBOTICS SYSTEMS",
   projects: [
     {
-      image: require("./assets/images/saayaHealthLogo.webp"), // Update image if available
-      projectName: "Disaster Tweet Classification",
+      image: require("./assets/images/saayaHealthLogo.webp"), // TODO: Replace with WikiLens screenshot
+      projectName: "WikiLens — Verifiable Hybrid RAG Engine",
       projectDesc:
-        "Built a text classification model in Python using GloVe embeddings and multi-input neural networks with bidirectional LSTMs to identify disaster tweets (81.9% accuracy).",
+        "Full-stack RAG pipeline built with Python, FastAPI, Qdrant, and Next.js. Combines dense embeddings with BM25 sparse search and Cohere Rerank 3.5, featuring deterministic n-gram citation verification and a confidence abstention gate.",
       footerLink: [
         {
           name: "View on GitHub",
-          url: "https://github.com/charlieatkinson"
+          url: "https://github.com/CharlieAtkinson/wikilens"
         }
       ]
     },
     {
-      image: require("./assets/images/nextuLogo.webp"), // Update image if available
-      projectName: "Netflix Catalogue Trends Visualisation",
+      image: require("./assets/images/nextuLogo.webp"), // TODO: Replace with CarRacing screenshot/GIF
+      projectName: "Autonomous Driving RL Agent (PPO)",
       projectDesc:
-        "Analysed and visualised Netflix's catalogue data using Amazon QuickSight and AWS S3 to build interactive dashboards for insight discovery.",
+        "Vision-based Proximal Policy Optimisation agent trained in PyTorch and Stable-Baselines3 to drive from raw pixels in Gymnasium's CarRacing-v3. Achieved an 833.48 mean reward and 0% spinout rate across 20 unseen procedural tracks.",
       footerLink: [
         {
           name: "View on GitHub",
-          url: "https://github.com/charlieatkinson"
+          url: "https://github.com/CharlieAtkinson/reinforcement_learning_car"
+        }
+      ]
+    },
+    {
+      image: require("./assets/images/saayaHealthLogo.webp"), // TODO: Replace with Uno detector screenshot
+      projectName: "Uno Cheat Detector (University Project)",
+      projectDesc:
+        "Real-time computer vision referee engineered with YOLOv11 Nano and OpenCV, achieving 0.970 mAP@50 at 12–15 FPS on CPU. Uses a temporal debounce filter and deterministic state machine to validate card plays and flag rule violations.",
+      footerLink: [
+        {
+          name: "View on GitHub",
+          url: "https://github.com/CharlieAtkinson/uno-cheat-detector"
+        }
+      ]
+    },
+    {
+      image: require("./assets/images/nextuLogo.webp"), // TODO: Replace with ROS 2 simulation screenshot
+      projectName: "Multi-Agent Pursuit Simulation (University Project)",
+      projectDesc:
+        "Autonomous 4-agent pursuit simulation built in ROS 2 Humble using decentralised inter-node communication, 0.4s predictive lead-pursuit lookahead, and virtual repulsion fields. Awarded a First-Class grade.",
+      footerLink: [
+        {
+          name: "View on GitHub",
+          url: "https://github.com/CharlieAtkinson/ros2-multi-agent-pursuit"
+        }
+      ]
+    },
+    {
+      image: require("./assets/images/saayaHealthLogo.webp"), // TODO: Replace with Raycaster screenshot
+      projectName: "2.5D Raycasting Engine",
+      projectDesc:
+        "Software-rendered 2.5D raycaster built from scratch in Python and NumPy. Refactored inner rendering loops into Numba JIT kernels (@njit), cutting frame render times by ~7x to hit 350+ FPS, complete with line-of-sight enemy AI and a 2D level editor.",
+      footerLink: [
+        {
+          name: "View on GitHub",
+          url: "https://github.com/CharlieAtkinson/py-raycaster"
         }
       ]
     }
   ],
-  display: false // Set false to hide this section, defaults to true
+  display: true // Set false to hide this section, defaults to true
 };
 
 // Achievement Section
 // Include certificates, talks etc
 
 const achievementSection = {
-  title: emoji("Achievements And Qualifications 🏆 "),
-  subtitle:
-    "Competitions, Certifications, and Awards from my academic and personal journey!",
+  title: "Achievements & Qualifications",
+  subtitle: "COMPETITIONS, AWARDS & CERTIFICATIONS",
 
   achievementsCards: [
     {
@@ -267,7 +288,7 @@ const blogSection = {
 
 const talkSection = {
   title: "TALKS",
-  subtitle: emoji(""),
+  subtitle: "",
   talks: [],
   display: false // Set false to hide this section
 };
@@ -275,7 +296,7 @@ const talkSection = {
 // Podcast Section
 
 const podcastSection = {
-  title: emoji("Podcast 🎙️"),
+  title: "Podcast",
   subtitle: "",
   podcast: [],
   display: false // Set false to hide this section
@@ -284,14 +305,14 @@ const podcastSection = {
 // Resume Section
 const resumeSection = {
   title: "Resume",
-  subtitle: "Feel free to check out or download my resume",
+  subtitle: "Download a copy of my CV",
   display: true // Set false to hide this section, defaults to true
 };
 
 const contactInfo = {
-  title: emoji("Contact Me ☎️"),
+  title: "Contact Me",
   subtitle:
-    "Discuss a graduate role in Machine Learning or just want to say hi? My Inbox is open for all.",
+    "Hiring for a Junior Machine Learning Engineer role or want to chat about a project? Get in touch.",
   number: "07504331346",
   email_address: "charlie@charlesxatkinson.co.uk"
 };
@@ -303,7 +324,7 @@ const twitterDetails = {
   display: false // Set true to display this section, defaults to false
 };
 
-const isHireable = true; // Set true since you are seeking a graduate role in Data Science
+const isHireable = true; // Set true since you are seeking a graduate role in Machine Learning
 
 export {
   illustration,
