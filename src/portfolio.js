@@ -181,6 +181,14 @@ const bigProjects = {
         "Full-stack RAG pipeline built with Python, FastAPI, Qdrant, and Next.js. Combines dense embeddings with BM25 sparse search and Cohere Rerank 3.5, featuring deterministic n-gram citation verification and a confidence abstention gate.",
       footerLink: [
         {
+          name: "Live Demo",
+          url: "https://wikilens-rosy.vercel.app/"
+        },
+        {
+          name: "Live API Docs",
+          url: "https://wikilens-api.onrender.com/docs"
+        },
+        {
           name: "View on GitHub",
           url: "https://github.com/CharlieAtkinson/wikilens"
         }
